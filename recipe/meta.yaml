@@ -3,7 +3,7 @@
 
 package:
   name: r-edfreader
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1602b74abb498f5133dd74f93242565b42f61869ca39ee8cbad934e84856ce1c
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
